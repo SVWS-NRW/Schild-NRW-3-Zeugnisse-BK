@@ -4,7 +4,7 @@ object RepOrt: TppReport
   PrinterSetup.BinName = 'Default'
   PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
   PrinterSetup.Duplex = dpVertical
-  PrinterSetup.PaperName = 'A4 210 x 297 mm'
+  PrinterSetup.PaperName = 'A4'
   PrinterSetup.PrinterName = 'Default'
   PrinterSetup.SaveDeviceSettings = False
   PrinterSetup.mmMarginBottom = 10000
@@ -165,7 +165,7 @@ object RepOrt: TppReport
         PrinterSetup.BinName = 'Default'
         PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
         PrinterSetup.Duplex = dpVertical
-        PrinterSetup.PaperName = 'A4 210 x 297 mm'
+        PrinterSetup.PaperName = 'A4'
         PrinterSetup.PrinterName = 'Default'
         PrinterSetup.SaveDeviceSettings = False
         PrinterSetup.mmMarginBottom = 10000
@@ -271,7 +271,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -494,7 +494,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
-              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.19041}\viewkind4\u' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
               'c1 '#13#10'\pard\qj\cf1\f0\fs24 Dem Zeugnis liegen zugrunde:\par'#13#10'\par' +
               #13#10#13#10'\pard\fi-320\li680\qj -\tab\f1 Die Verordnung \'#39'fcber die Au' +
               'sbildung und Pr\'#39'fcfung in den Bildungsg\'#39'e4ngen des Berufskolle' +
@@ -696,7 +696,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
-              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.19041}\viewkind4\u' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
               'c1 '#13#10'\pard\cf1\f0\fs24 <dbtext datapipeline='#39'Schueler'#39'>Anrede</d' +
               'btext>\b  <dbtext datapipeline='#39'Schueler'#39'>VornameName</dbtext>\p' +
               'ar'#13#10'\par'#13#10#13#10'\pard\qj\b0\f1 hat mit der Versetzung in die n\'#39'e4ch' +
@@ -733,7 +733,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
-              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.19041}\viewkind4\u' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
               'c1 '#13#10'\pard\cf1\f0\fs24 <dbtext datapipeline='#39'Schueler'#39'>Anrede</d' +
               'btext>\b  <dbtext datapipeline='#39'Schueler'#39'>\f1 Alle\f0 Vorname\f1' +
               ' n\f0 Name</dbtext>\par'#13#10'\par'#13#10#13#10'\pard\qj\b0\f1 hat mit der Vers' +
@@ -770,7 +770,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
-              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.19041}\viewkind4\u' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
               'c1 '#13#10'\pard\cf1\f0\fs24 <dbtext datapipeline='#39'Schueler'#39'>Anrede</d' +
               'btext>\b  <dbtext datapipeline='#39'Schueler'#39'>\f1 Alle\f0 Vorname\f1' +
               ' n\f0 Name</dbtext>\par'#13#10'\par'#13#10#13#10'\pard\qj\b0\f1 hat mit der Vers' +
@@ -939,7 +939,7 @@ object RepOrt: TppReport
         PrinterSetup.BinName = 'Default'
         PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
         PrinterSetup.Duplex = dpVertical
-        PrinterSetup.PaperName = 'A4 210 x 297 mm'
+        PrinterSetup.PaperName = 'A4'
         PrinterSetup.PrinterName = 'Default'
         PrinterSetup.SaveDeviceSettings = False
         PrinterSetup.mmMarginBottom = 10000
@@ -983,7 +983,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1070,7 +1070,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1159,7 +1159,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\fi-160\l' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\fi-160\l' +
               'i160\qj\cf1\super\f0\fs16 1  \nosupersub Notenstufen gem\'#39'e4\'#39'df' +
               ' \'#39'a7 48 Absatz 3 SchulG: sehr gut (1), gut (2), befriedigend (3' +
               '), ausreichend (4), mangelhaft (5), ungen\'#39'fcgend (6)\par'#13#10#13#10'\pa' +
@@ -1210,7 +1210,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1293,7 +1293,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsbezogen'
                   mmHeight = 5027
                   mmLeft = 129911
-                  mmTop = 265
+                  mmTop = 795
                   mmWidth = 40217
                   BandType = 4
                   LayerName = Foreground4
@@ -1314,7 +1314,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsbezogen'
                   mmHeight = 5027
                   mmLeft = 174096
-                  mmTop = 265
+                  mmTop = 795
                   mmWidth = 4763
                   BandType = 4
                   LayerName = Foreground4
@@ -1323,7 +1323,7 @@ object RepOrt: TppReport
                   DesignLayer = ppDesignLayer5
                   UserName = 'DBMemo1'
                   Border.mmPadding = 0
-                  CharWrap = False
+                  CharWrap = True
                   DataField = 'Zeugnisbezeichnung'
                   DataPipeline = dmPipelines.plBKBerufsbezogen
                   Font.Charset = ANSI_CHARSET
@@ -1337,7 +1337,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsbezogen'
                   mmHeight = 4763
                   mmLeft = 10054
-                  mmTop = 265
+                  mmTop = 795
                   mmWidth = 118798
                   BandType = 4
                   LayerName = Foreground4
@@ -1466,7 +1466,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1509,8 +1509,9 @@ object RepOrt: TppReport
               end
               object ppDetailBand5: TppDetailBand
                 Border.mmPadding = 0
+                PrintHeight = phDynamic
                 mmBottomOffset = 0
-                mmHeight = 5000
+                mmHeight = 5500
                 mmPrintPosition = 0
                 object ppDBText11: TppDBText
                   DesignLayer = ppDesignLayer6
@@ -1528,8 +1529,8 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsuebergreifend'
                   mmHeight = 5027
                   mmLeft = 10054
-                  mmTop = 265
-                  mmWidth = 1059
+                  mmTop = 1003
+                  mmWidth = 35190
                   BandType = 4
                   LayerName = Foreground5
                 end
@@ -1549,7 +1550,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsuebergreifend'
                   mmHeight = 5027
                   mmLeft = 129911
-                  mmTop = 265
+                  mmTop = 1003
                   mmWidth = 40217
                   BandType = 4
                   LayerName = Foreground5
@@ -1570,7 +1571,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKBerufsuebergreifend'
                   mmHeight = 5027
                   mmLeft = 173038
-                  mmTop = 265
+                  mmTop = 1003
                   mmWidth = 5292
                   BandType = 4
                   LayerName = Foreground5
@@ -1625,7 +1626,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1675,6 +1676,7 @@ object RepOrt: TppReport
                 object ppDBText14: TppDBText
                   DesignLayer = ppDesignLayer7
                   UserName = 'DBText14'
+                  CharWrap = True
                   Border.mmPadding = 0
                   Color = clSilver
                   DataField = 'Notenklartext'
@@ -1688,7 +1690,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKDifferenzierung'
                   mmHeight = 5027
                   mmLeft = 129911
-                  mmTop = 265
+                  mmTop = 795
                   mmWidth = 40217
                   BandType = 4
                   LayerName = Foreground6
@@ -1697,7 +1699,7 @@ object RepOrt: TppReport
                   DesignLayer = ppDesignLayer7
                   UserName = 'DBMemo2'
                   Border.mmPadding = 0
-                  CharWrap = False
+                  CharWrap = True
                   DataField = 'Zeugnisbezeichnung'
                   DataPipeline = dmPipelines.plBKDifferenzierung
                   Font.Charset = ANSI_CHARSET
@@ -1711,7 +1713,7 @@ object RepOrt: TppReport
                   DataPipelineName = 'plBKDifferenzierung'
                   mmHeight = 4763
                   mmLeft = 10054
-                  mmTop = 265
+                  mmTop = 795
                   mmWidth = 119592
                   BandType = 4
                   LayerName = Foreground6
@@ -1759,7 +1761,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -1842,9 +1844,9 @@ object RepOrt: TppReport
                   FormFieldSettings.FormFieldType = fftNone
                   Transparent = True
                   WordWrap = True
-                  mmHeight = 13229
+                  mmHeight = 15875
                   mmLeft = 10319
-                  mmTop = 6879
+                  mmTop = 4234
                   mmWidth = 158750
                   BandType = 4
                   LayerName = Foreground7
@@ -1864,9 +1866,9 @@ object RepOrt: TppReport
                   FormFieldSettings.FormFieldType = fftNone
                   Transparent = True
                   WordWrap = True
-                  mmHeight = 13494
+                  mmHeight = 14817
                   mmLeft = 10319
-                  mmTop = 21696
+                  mmTop = 20373
                   mmWidth = 158750
                   BandType = 4
                   LayerName = Foreground7
@@ -1979,7 +1981,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\qj\cf1\b' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\qj\cf1\b' +
               '\f0\fs20 Rechtsbehelfsbelehrung:\tab\b0\tab\tab\tab\tab\tab\par'#13 +
               #10'Gegen dieses Zeugnis kann innerhalb eines Monats nach Bekanntga' +
               'be des Zeugnisses Widerspruch eingelegt werden. Der Widerspruch ' +
@@ -2020,7 +2022,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
               '252\slmult1\cf1\super\f0\fs16 3 \nosupersub  Die F\'#39'e4cher im be' +
               'rufsbezogenen Lernbereich umfassen die in der Anlage aufgef\'#39'fch' +
               'rten Lernfelder.\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
@@ -2063,7 +2065,7 @@ object RepOrt: TppReport
               PrinterSetup.BinName = 'Default'
               PrinterSetup.DocumentName = 'AGZ-2026.2- 2jBFS (Anl B5).rtm'
               PrinterSetup.Duplex = dpVertical
-              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PaperName = 'A4'
               PrinterSetup.PrinterName = 'Default'
               PrinterSetup.SaveDeviceSettings = False
               PrinterSetup.mmMarginBottom = 10000
@@ -2298,7 +2300,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\cf1\f0\f' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\cf1\f0\f' +
               's24 2. Seite des Zeugnisses f\'#39'fcr <dbtext datapipeline='#39'Schuele' +
               'r'#39'>AdressAnrede</dbtext> \b <dbtext datapipeline='#39'Schueler'#39'>Alle' +
               'VornamenName</dbtext>\par'#13#10'}'#13#10#0
@@ -2329,7 +2331,7 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
               '252\slmult1\cf1\super\f0\fs16 4 \nosupersub  In den fachpraktisc' +
               'hen Anteilen der F\'#39'e4cher und Lernfelder wurden keine ausreiche' +
               'nden Leistungen erzielt.\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
@@ -2362,11 +2364,11 @@ object RepOrt: TppReport
             RichText = 
               '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
               '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
-              '\*\generator Riched20 10.0.19041}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
-              '252\slmult1\cf1\f0\fs24 In der Konferenz am <dbtext datapipeline' +
-              '='#39'plLernabschnitte'#39'>Konferenzdatum</dbtext> sind folgende Leistu' +
-              'ngen\super 1,2\nosupersub  festgestellt worden:\par'#13#10#13#10'\pard\par' +
-              #13#10'}'#13#10#0
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
+              '252\slmult1\cf1\f0\fs24 In der Konferenz am \b <dbtext datapipel' +
+              'ine='#39'plLernabschnitte'#39'>Konferenzdatum</dbtext>\b0  sind folgende' +
+              ' Leistungen\super 1,2\nosupersub  festgestellt worden:\par'#13#10#13#10'\p' +
+              'ard\par'#13#10'}'#13#10#0
             RemoveEmptyLines = False
             Stretch = True
             Transparent = True
@@ -2505,7 +2507,7 @@ object RepOrt: TppReport
       61726574506F730102010202000001060F5472614576656E7448616E646C6572
       0B50726F6772616D4E616D6506115265706F72744265666F72655072696E740B
       50726F6772616D54797065070B747450726F63656475726506536F7572636514
-      3701000070726F636564757265205265706F72744265666F72655072696E743B
+      5101000070726F636564757265205265706F72744265666F72655072696E743B
       0D0A626567696E0D0A20205072616B74696B756D736461756572203A3D205374
       72696E67496E7075742827426974746520556D66616E6720646573205072616B
       74696B756D732065696E676562656E2028303D6B65696E205072616B74696B75
@@ -2514,39 +2516,40 @@ object RepOrt: TppReport
       C3BC62657273636872696562656E2077657264656E2E272C273320576F636865
       6E27293B0D0A0D0A0D0A766F727363686C61673A3D2753746161746C69636820
       67657072C3BC6674657220272B4C65726E61627363686E697474655B27466163
-      686B6C617373655F6D275D3B0D0A20202020200D0A656E643B0D0A0D436F6D70
-      6F6E656E744E616D6506065265706F7274094576656E744E616D65060B426566
-      6F72655072696E74074576656E7449440201084361726574506F730102010208
-      000001060F5472614576656E7448616E646C65720B50726F6772616D4E616D65
-      061647726F7570314265666F726547726F7570427265616B0B50726F6772616D
-      54797065070B747450726F63656475726506536F75726365140403000070726F
-      6365647572652047726F7570314265666F726547726F7570427265616B3B0D0A
-      5641520D0A20206F7074696F6E656E203A20535452494E473B0D0A2020747265
-      6E6E7A65696368656E203A20535452494E473B0D0A0D0A626567696E0D0A2049
-      46202053636875656C65725B2747657363686C65636874275D3D33207468656E
-      2062657275663A3D202753746161746C6963682067657072C3BC667465722027
-      2B204C65726E61627363686E697474655B2742657275667362657A656963686E
-      756E67275D3B0D0A204946202053636875656C65725B2747657363686C656368
-      74275D3D34207468656E206265727566203A3D202753746161746C6963682067
-      657072C3BC66746520272B4C65726E61627363686E697474655B274265727566
-      7362657A656963686E756E67275D3B0D0A20494620202853636875656C65725B
-      2747657363686C65636874275D3D3529206F72202853636875656C65725B2747
-      657363686C65636874275D3D3629207468656E2020494620202853636875656C
-      65725B2747657363686C65636874275D3D3529206F72202853636875656C6572
-      5B2747657363686C65636874275D3D3629207468656E20424547494E0D0A2020
-      20207472656E6E7A65696368656E203A3D202723273B0D0A202020206F707469
-      6F6E656E203A3D202753746161746C6963682067657072C3BC6674657220272B
-      4C65726E61627363686E697474655B27466163686B6C617373655F6D275D202B
-      207472656E6E7A65696368656E202B202753746161746C6963682067657072C3
-      BC66746520272B4C65726E61627363686E697474655B27466163686B6C617373
-      655F77275D3B0D0A202020206265727566203A3D2053656C656374537472696E
-      6745782827426974746520466F726D206465722042657275667362657A656963
-      686E756E672077C3A4686C656E2066C3BC7220272B53636875656C65725B274E
-      616D65566F726E616D65275D2B27203A272C206F7074696F6E656E2C20747265
-      6E6E7A65696368656E293B0D0A2020454E443B200D0A0D0A20656E643B0D0A0D
-      0A0D436F6D706F6E656E744E616D65060647726F757031094576656E744E616D
-      6506104265666F726547726F7570427265616B074576656E744944021C084361
-      726574506F730102010209000000}
+      686B6C617373655F6D275D3B0D0A2020506970656C696E654F6566666E656E28
+      5665726D65726B65293B2020200D0A656E643B0D0A0D436F6D706F6E656E744E
+      616D6506065265706F7274094576656E744E616D65060B4265666F7265507269
+      6E74074576656E7449440201084361726574506F7301021D0207000001060F54
+      72614576656E7448616E646C65720B50726F6772616D4E616D65061647726F75
+      70314265666F726547726F7570427265616B0B50726F6772616D54797065070B
+      747450726F63656475726506536F75726365140403000070726F636564757265
+      2047726F7570314265666F726547726F7570427265616B3B0D0A5641520D0A20
+      206F7074696F6E656E203A20535452494E473B0D0A20207472656E6E7A656963
+      68656E203A20535452494E473B0D0A0D0A626567696E0D0A2049462020536368
+      75656C65725B2747657363686C65636874275D3D33207468656E206265727566
+      3A3D202753746161746C6963682067657072C3BC6674657220272B204C65726E
+      61627363686E697474655B2742657275667362657A656963686E756E67275D3B
+      0D0A204946202053636875656C65725B2747657363686C65636874275D3D3420
+      7468656E206265727566203A3D202753746161746C6963682067657072C3BC66
+      746520272B4C65726E61627363686E697474655B2742657275667362657A6569
+      63686E756E67275D3B0D0A20494620202853636875656C65725B274765736368
+      6C65636874275D3D3529206F72202853636875656C65725B2747657363686C65
+      636874275D3D3629207468656E2020494620202853636875656C65725B274765
+      7363686C65636874275D3D3529206F72202853636875656C65725B2747657363
+      686C65636874275D3D3629207468656E20424547494E0D0A202020207472656E
+      6E7A65696368656E203A3D202723273B0D0A202020206F7074696F6E656E203A
+      3D202753746161746C6963682067657072C3BC6674657220272B4C65726E6162
+      7363686E697474655B27466163686B6C617373655F6D275D202B207472656E6E
+      7A65696368656E202B202753746161746C6963682067657072C3BC6674652027
+      2B4C65726E61627363686E697474655B27466163686B6C617373655F77275D3B
+      0D0A202020206265727566203A3D2053656C656374537472696E674578282742
+      6974746520466F726D206465722042657275667362657A656963686E756E6720
+      77C3A4686C656E2066C3BC7220272B53636875656C65725B274E616D65566F72
+      6E616D65275D2B27203A272C206F7074696F6E656E2C207472656E6E7A656963
+      68656E293B0D0A2020454E443B200D0A0D0A20656E643B0D0A0D0A0D436F6D70
+      6F6E656E744E616D65060647726F757031094576656E744E616D650610426566
+      6F726547726F7570427265616B074576656E744944021C084361726574506F73
+      0102010209000000}
   end
   object ppDesignLayers1: TppDesignLayers
     object ppDesignLayer1: TppDesignLayer

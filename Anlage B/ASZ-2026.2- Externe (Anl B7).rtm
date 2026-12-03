@@ -1,0 +1,1776 @@
+object RepOrt: TppReport
+  AutoStop = False
+  DataPipeline = dmPipelines.Schueler
+  PrinterSetup.BinName = 'Default'
+  PrinterSetup.DocumentName = 'ASZ-2026.1- Externe (Anl B7).rtm'
+  PrinterSetup.Duplex = dpHorizontal
+  PrinterSetup.Orientation = poLandscape
+  PrinterSetup.PaperName = 'A3'
+  PrinterSetup.PrinterName = 'Default'
+  PrinterSetup.SaveDeviceSettings = False
+  PrinterSetup.mmMarginBottom = 10000
+  PrinterSetup.mmMarginLeft = 20000
+  PrinterSetup.mmMarginRight = 10000
+  PrinterSetup.mmMarginTop = 10000
+  PrinterSetup.mmPaperHeight = 297000
+  PrinterSetup.mmPaperWidth = 420000
+  PrinterSetup.PaperSize = 8
+  SaveAsTemplate = True
+  Template.FileName = 
+    'C:\SVWS-Arbeitsverzeichnis\SchILD-Reports\Zeugnisse 2026\Anlage ' +
+    'B\ASZ-2026.2- Externe (Anl B7).rtm'
+  Template.Format = ftASCII
+  Units = utMillimeters
+  AllowPrintToArchive = True
+  AllowPrintToFile = True
+  ArchiveFileName = '($MyDocuments)\ReportArchive.raf'
+  DeviceType = 'Screen'
+  DefaultFileDeviceType = 'PDF'
+  EmailSettings.ReportFormat = 'PDF'
+  EmailSettings.ConnectionSettings.MailService = 'SMTP'
+  EmailSettings.ConnectionSettings.WebMail.GmailSettings.OAuth2.AuthStorage = [oasAccessToken, oasRefreshToken, oasEncryptTokens]
+  EmailSettings.ConnectionSettings.WebMail.GmailSettings.OAuth2.RedirectURI = 'http://localhost'
+  EmailSettings.ConnectionSettings.WebMail.GmailSettings.OAuth2.RedirectPort = 0
+  EmailSettings.ConnectionSettings.WebMail.GmailSettings.OAuth2.RefreshTokenLifeSpan = 365
+  EmailSettings.ConnectionSettings.WebMail.Outlook365Settings.OAuth2.AuthStorage = [oasAccessToken, oasRefreshToken, oasEncryptTokens]
+  EmailSettings.ConnectionSettings.WebMail.Outlook365Settings.OAuth2.RedirectURI = 'http://localhost'
+  EmailSettings.ConnectionSettings.WebMail.Outlook365Settings.OAuth2.RedirectPort = 0
+  EmailSettings.ConnectionSettings.WebMail.Outlook365Settings.OAuth2.RefreshTokenLifeSpan = 365
+  EmailSettings.ConnectionSettings.EnableMultiPlugin = False
+  EmailSettings.ConnectionSettings.ConnectionStatusInfo = [csiStatusBar]
+  EmailSettings.DeleteFile = False
+  EmailSettings.Enabled = True
+  EmailSettings.PreviewInEmailClient = False
+  EmailSettings.ShowEmailDialog = True
+  Icon.Data = {
+    0000010001002020100000000000E80200001600000028000000200000004000
+    0000010004000000000080020000000000000000000000000000000000000000
+    000000008000008000000080800080000000800080008080000080808000C0C0
+    C0000000FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000C00000CC00000000000000000000000C0C000C00C000000000000000
+    0000000C00CCC00000000000000000000000000C000000000000000000000000
+    00007777C7770000000000000000000000007BBBCBB7000F0000000000000000
+    00007BCCBBB700FFF00000000000000000007BBBBBB700FFF000000000000000
+    00007BBBBBB700FF770000000000000000007333BBB7000F7B00000000000000
+    000070003BB70007B7700000000000000000999903B700007B70000000000000
+    0001999990770000B7B700000000000000019999900000000B77000000000000
+    0001999990000000000010000000000000011999900000000071700000000000
+    0000111100000000001710000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    000000000000000000000000000000000000000000000000000000000000FFFF
+    FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF7
+    CFFFFFEBB7FFFFEC3FFFFFEF9FFFFF008FFFFF0087FFFF0083FFFF0083FFFF00
+    81FFFF00C1FFFF00C0FFFE00E0FFFC00E07FFC03F07FFC03F03FFC03F83FFE07
+    F83FFF0FFC7FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF}
+  LanguageID = 'Default'
+  OpenFile = False
+  OutlineSettings.CreateNode = True
+  OutlineSettings.CreatePageNodes = True
+  OutlineSettings.Enabled = True
+  OutlineSettings.Visible = True
+  ThumbnailSettings.Enabled = True
+  ThumbnailSettings.Visible = True
+  ThumbnailSettings.DeadSpace = 30
+  ThumbnailSettings.PageHighlight.Width = 3
+  ThumbnailSettings.ThumbnailSize = tsSmall
+  PDFSettings.Author = 'Schild-NRW'
+  PDFSettings.EmbedFontOptions = [efUseSubset]
+  PDFSettings.EncryptSettings.AllowCopy = True
+  PDFSettings.EncryptSettings.AllowInteract = True
+  PDFSettings.EncryptSettings.AllowModify = True
+  PDFSettings.EncryptSettings.AllowPrint = True
+  PDFSettings.EncryptSettings.AllowExtract = True
+  PDFSettings.EncryptSettings.AllowAssemble = True
+  PDFSettings.EncryptSettings.AllowQualityPrint = True
+  PDFSettings.EncryptSettings.Enabled = False
+  PDFSettings.EncryptSettings.KeyLength = kl40Bit
+  PDFSettings.EncryptSettings.EncryptionType = etRC4
+  PDFSettings.DigitalSignatureSettings.SignPDF = False
+  PDFSettings.FontEncoding = feUnicode
+  PDFSettings.ImageCompressionLevel = 25
+  PDFSettings.PDFAFormat = pafNone
+  PDFSettings.Layers = False
+  PDFSettings.Outline = False
+  PreviewFormSettings.PageBorder.mmPadding = 0
+  PreviewFormSettings.SinglePageOnly = True
+  PreviewFormSettings.ZoomSetting = zs100Percent
+  RTFSettings.AppName = 'ReportBuilder'
+  RTFSettings.Author = 'ReportBuilder'
+  RTFSettings.DefaultFont.Charset = DEFAULT_CHARSET
+  RTFSettings.DefaultFont.Color = clWindowText
+  RTFSettings.DefaultFont.Height = -15
+  RTFSettings.DefaultFont.Name = 'Arial'
+  RTFSettings.DefaultFont.Style = []
+  RTFSettings.Title = 'Report'
+  TextFileName = '($MyDocuments)\Report.pdf'
+  TextSearchSettings.DefaultString = '<Suchtext>'
+  TextSearchSettings.Enabled = True
+  XLSSettings.AppName = 'ReportBuilder'
+  XLSSettings.Author = 'ReportBuilder'
+  XLSSettings.Subject = 'Report'
+  XLSSettings.Title = 'Report'
+  XLSSettings.WorksheetName = 'Report'
+  CloudDriveSettings.DropBoxSettings.OAuth2.AuthStorage = [oasAccessToken, oasRefreshToken, oasEncryptTokens]
+  CloudDriveSettings.DropBoxSettings.OAuth2.RedirectURI = 'http://localhost'
+  CloudDriveSettings.DropBoxSettings.OAuth2.RedirectPort = 0
+  CloudDriveSettings.DropBoxSettings.OAuth2.RefreshTokenLifeSpan = 365
+  CloudDriveSettings.DropBoxSettings.DirectorySupport = True
+  CloudDriveSettings.DropBoxSettings.SharedResources = True
+  CloudDriveSettings.GoogleDriveSettings.OAuth2.AuthStorage = [oasAccessToken, oasRefreshToken, oasEncryptTokens]
+  CloudDriveSettings.GoogleDriveSettings.OAuth2.RedirectURI = 'http://localhost'
+  CloudDriveSettings.GoogleDriveSettings.OAuth2.RedirectPort = 0
+  CloudDriveSettings.GoogleDriveSettings.OAuth2.RefreshTokenLifeSpan = 365
+  CloudDriveSettings.GoogleDriveSettings.DirectorySupport = False
+  CloudDriveSettings.GoogleDriveSettings.SharedResources = False
+  CloudDriveSettings.OneDriveSettings.OAuth2.AuthStorage = [oasAccessToken, oasRefreshToken, oasEncryptTokens]
+  CloudDriveSettings.OneDriveSettings.OAuth2.RedirectURI = 'http://localhost'
+  CloudDriveSettings.OneDriveSettings.OAuth2.RedirectPort = 0
+  CloudDriveSettings.OneDriveSettings.OAuth2.RefreshTokenLifeSpan = 365
+  CloudDriveSettings.OneDriveSettings.DirectorySupport = True
+  CloudDriveSettings.OneDriveSettings.SharedResources = True
+  Left = 128
+  Top = 8
+  Version = '23.02'
+  mmColumnWidth = 0
+  DataPipelineName = 'Schueler'
+  object ppDetailBand1: TppDetailBand
+    Border.mmPadding = 0
+    PrintHeight = phDynamic
+    mmBottomOffset = 0
+    mmHeight = 13229
+    mmPrintPosition = 0
+    object ppSubReport1: TppSubReport
+      DesignLayer = ppDesignLayer1
+      UserName = 'SubReport1'
+      ExpandAll = False
+      NewPrintJob = False
+      OutlineSettings.CreateNode = True
+      TraverseAllData = False
+      mmHeight = 5027
+      mmLeft = 0
+      mmTop = 529
+      mmWidth = 390000
+      BandType = 4
+      LayerName = Foreground
+      mmBottomOffset = 0
+      mmOverFlowOffset = 0
+      mmStopPosition = 0
+      mmMinHeight = 0
+      object ppChildReport1: TppChildReport
+        PrinterSetup.BinName = 'Default'
+        PrinterSetup.DocumentName = 'ASZ-2026.1- Externe (Anl B7).rtm'
+        PrinterSetup.Duplex = dpHorizontal
+        PrinterSetup.Orientation = poLandscape
+        PrinterSetup.PaperName = 'A3'
+        PrinterSetup.PrinterName = 'Default'
+        PrinterSetup.SaveDeviceSettings = False
+        PrinterSetup.mmMarginBottom = 10000
+        PrinterSetup.mmMarginLeft = 20000
+        PrinterSetup.mmMarginRight = 10000
+        PrinterSetup.mmMarginTop = 10000
+        PrinterSetup.mmPaperHeight = 297000
+        PrinterSetup.mmPaperWidth = 420000
+        PrinterSetup.PaperSize = 8
+        Template.Format = ftASCII
+        Units = utMillimeters
+        Version = '23.02'
+        mmColumnWidth = 0
+        object ppDetailBand2: TppDetailBand
+          Border.mmPadding = 0
+          PrintHeight = phDynamic
+          mmBottomOffset = 0
+          mmHeight = 304271
+          mmPrintPosition = 0
+          object ppDBText1: TppDBText
+            DesignLayer = ppDesignLayer2
+            UserName = 'DBText1'
+            AutoSize = True
+            Border.mmPadding = 0
+            DataField = 'AlleVornamenName'
+            DataPipeline = dmPipelines.Schueler
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            ParentDataPipeline = False
+            Transparent = True
+            DataPipelineName = 'Schueler'
+            mmHeight = 5027
+            mmLeft = 249767
+            mmTop = 99748
+            mmWidth = 36248
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppDBText2: TppDBText
+            DesignLayer = ppDesignLayer2
+            UserName = 'DBText2'
+            Border.mmPadding = 0
+            DataField = 'Geburtsort'
+            DataPipeline = dmPipelines.Schueler
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            ParentDataPipeline = False
+            Transparent = True
+            DataPipelineName = 'Schueler'
+            mmHeight = 5027
+            mmLeft = 293424
+            mmTop = 108744
+            mmWidth = 86519
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppDBText3: TppDBText
+            DesignLayer = ppDesignLayer2
+            UserName = 'DBText3'
+            Border.mmPadding = 0
+            DataField = 'Geburtsdatum'
+            DataPipeline = dmPipelines.Schueler
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            ParentDataPipeline = False
+            Transparent = True
+            DataPipelineName = 'Schueler'
+            mmHeight = 5027
+            mmLeft = 249767
+            mmTop = 108744
+            mmWidth = 26458
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel2: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label2'
+            AutoSize = False
+            Border.mmPadding = 0
+            Caption = 'Berufsabschlusszeugnis'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 14
+            Font.Style = [fsBold]
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            TextAlignment = taCentered
+            Transparent = True
+            mmHeight = 6085
+            mmLeft = 194998
+            mmTop = 77788
+            mmWidth = 184150
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel3: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label3'
+            Border.mmPadding = 0
+            Caption = 'geboren am'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 219869
+            mmTop = 108744
+            mmWidth = 20373
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel4: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label4'
+            Border.mmPadding = 0
+            Caption = 'in'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 283634
+            mmTop = 108744
+            mmWidth = 3175
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppRichText1: TppRichText
+            DesignLayer = ppDesignLayer2
+            UserName = 'RichText1'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText1'
+            ExportRTFAsBitmap = False
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
+              'c1 '#13#10'\pard\qj\cf1\f0\fs24\par'#13#10'Dem Zeugnis liegen zugrunde:\par'#13 +
+              #10'\par'#13#10#13#10'\pard\fi-300\li660\qj -\tab\f1 Die Verordnung \'#39'fcber d' +
+              'ie Ausbildung und Pr\'#39'fcfung in den Bildungsg\'#39'e4ngen des Berufs' +
+              'kollegs (Ausbildungs- und Pr\'#39'fcfungsordnung Berufskolleg - APO-' +
+              'BK) vom 26. Mai 1999 (SGV. NRW. 223/BASS 13-33 Nr. 1.1) in der j' +
+              'eweils geltenden Fassung,\f0\par'#13#10'-\tab\f1 die Rahmenvereinbarun' +
+              'g \'#39'fcber die Berufsfachschulen (Beschluss der Kultusministerkon' +
+              'ferenz vom 17.10.2013) in der jeweils geltenden Fassung.\f0\par'#13 +
+              #10#13#10'\pard\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            ShiftRelativeTo = ppRichText3
+            Stretch = True
+            Transparent = True
+            mmHeight = 50536
+            mmLeft = 219869
+            mmTop = 227807
+            mmWidth = 160073
+            BandType = 4
+            LayerName = Foreground1
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppDBText4: TppDBText
+            DesignLayer = ppDesignLayer2
+            UserName = 'DBText4'
+            Border.mmPadding = 0
+            DataField = 'Anrede'
+            DataPipeline = dmPipelines.Schueler
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            ParentDataPipeline = False
+            Transparent = True
+            DataPipelineName = 'Schueler'
+            mmHeight = 5027
+            mmLeft = 219869
+            mmTop = 99748
+            mmWidth = 23548
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppRichText2: TppRichText
+            DesignLayer = ppDesignLayer2
+            UserName = 'RichText2'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText2'
+            ExportRTFAsBitmap = False
+            RemoveEmptyLines = False
+            Transparent = True
+            mmHeight = 217223
+            mmLeft = 10054
+            mmTop = 22754
+            mmWidth = 162358
+            BandType = 4
+            LayerName = Foreground1
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppLabel15: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label15'
+            Border.mmPadding = 0
+            Caption = 'Label15'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5028
+            mmLeft = 294482
+            mmTop = 124354
+            mmWidth = 13758
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel12: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label12'
+            Border.mmPadding = 0
+            Caption = 'mit dem Schwerpunkt'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5028
+            mmLeft = 219869
+            mmTop = 130704
+            mmWidth = 36777
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel23: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label23'
+            Border.mmPadding = 0
+            Caption = 'Label23'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 294482
+            mmTop = 131234
+            mmWidth = 13758
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel25: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label25'
+            Border.mmPadding = 0
+            Caption = 'im Fachbereich'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 219869
+            mmTop = 123825
+            mmWidth = 25929
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppDBText18: TppDBText
+            DesignLayer = ppDesignLayer2
+            UserName = 'DBText18'
+            Border.mmPadding = 0
+            DataField = 'Berufsbezeichnung'
+            DataPipeline = dmPipelines.plLernabschnitte
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            ParentDataPipeline = False
+            TextAlignment = taCentered
+            Transparent = True
+            WordWrap = True
+            VerticalAlignment = avCenter
+            DataPipelineName = 'plLernabschnitte'
+            mmHeight = 5027
+            mmLeft = 220134
+            mmTop = 144727
+            mmWidth = 160602
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel1: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label1'
+            Border.mmPadding = 0
+            Caption = 'hat die staatliche Berufsabschlusspr'#252'fung'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 219869
+            mmTop = 116417
+            mmWidth = 72232
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel7: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label7'
+            Border.mmPadding = 0
+            Caption = 'Label7'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5027
+            mmLeft = 219869
+            mmTop = 138642
+            mmWidth = 11377
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppLabel13: TppLabel
+            DesignLayer = ppDesignLayer2
+            UserName = 'Label13'
+            Border.mmPadding = 0
+            Caption = 'zu f'#252'hren.'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+            FormFieldSettings.FormFieldType = fftNone
+            Transparent = True
+            mmHeight = 5028
+            mmLeft = 220134
+            mmTop = 152929
+            mmWidth = 16933
+            BandType = 4
+            LayerName = Foreground1
+          end
+          object ppRichText3: TppRichText
+            DesignLayer = ppDesignLayer2
+            UserName = 'RichText3'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText3'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{\*\generat' +
+              'or Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\cf1\f0\fs24\par'#13#10#13 +
+              #10'\pard\qj Mit dem Berufsabschluss hat <dbtext datapipeline='#39'Schu' +
+              'eler'#39'>Anrede</dbtext> <dbtext datapipeline='#39'Schueler'#39'>VornameNam' +
+              'e</dbtext> gleichzeitig die fachlichen Qualifikationen entsprech' +
+              'end den Vorgaben des Curriculums des Deutschen Jugendinstituts "' +
+              'Qualifizierung zur Kindertagespflege" erworben.\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 31221
+            mmLeft = 219869
+            mmTop = 173038
+            mmWidth = 159279
+            BandType = 4
+            LayerName = Foreground1
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppRichText5: TppRichText
+            DesignLayer = ppDesignLayer2
+            UserName = 'RichText5'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            Border.mmPadding = 0
+            Caption = 'RichText5'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\cf1\f0\f' +
+              's24 4. Seite des Zeugnisses f\'#39'fcr <dbtext datapipeline='#39'Schuele' +
+              'r'#39'>AdressAnrede</dbtext>\b  <dbtext datapipeline='#39'Schueler'#39'>Alle' +
+              'VornamenName</dbtext>\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 6350
+            mmLeft = 10054
+            mmTop = 6085
+            mmWidth = 166688
+            BandType = 4
+            LayerName = Foreground1
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object myDynamicLoadingSubRepOrt1: TmyDynamicLoadingSubRepOrt
+            DesignLayer = ppDesignLayer2
+            UserName = 'DynamicLoadingSubRepOrt1'
+            ExpandAll = False
+            NewPrintJob = False
+            OutlineSettings.CreateNode = True
+            ParentWIDth = False
+            TraverseAllData = False
+            FileName = 'Zeugnis_Kopf f'#252'r ASZ.rtm'
+            mmHeight = 5027
+            mmLeft = 194998
+            mmTop = 10054
+            mmWidth = 190765
+            BandType = 4
+            LayerName = Foreground1
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+            object ppChildReport4: TppChildReport
+              PrinterSetup.BinName = 'Default'
+              PrinterSetup.DocumentName = 'ASZ-2026.1- Externe (Anl B7).rtm'
+              PrinterSetup.Duplex = dpHorizontal
+              PrinterSetup.Orientation = poLandscape
+              PrinterSetup.PaperName = 'A3'
+              PrinterSetup.PrinterName = 'Default'
+              PrinterSetup.SaveDeviceSettings = False
+              PrinterSetup.mmMarginBottom = 10000
+              PrinterSetup.mmMarginLeft = 20000
+              PrinterSetup.mmMarginRight = 10000
+              PrinterSetup.mmMarginTop = 10000
+              PrinterSetup.mmPaperHeight = 297000
+              PrinterSetup.mmPaperWidth = 420000
+              PrinterSetup.PaperSize = 8
+              Units = utMillimeters
+              Version = '23.02'
+              mmColumnWidth = 0
+              object ppDesignLayers5: TppDesignLayers
+                object ppDesignLayer5: TppDesignLayer
+                  UserName = 'Foreground3'
+                  LayerType = ltBanded
+                  Index = 0
+                end
+              end
+            end
+          end
+        end
+        object raCodeModule1: TraCodeModule
+          ProgramStream = {
+            01060F5472614576656E7448616E646C65720B50726F6772616D4E616D650611
+            44657461696C4265666F72655072696E740B50726F6772616D54797065070B74
+            7450726F63656475726506536F75726365143F04000070726F63656475726520
+            44657461696C4265666F72655072696E743B0D0A766172206C61656E6765203A
+            20696E74656765723B0D0A626567696E0D0A2020202F2F617573206465722041
+            504F2D424B2D4B656E6E756E67206465732041627363686C7573736573207765
+            7264656E206E75722064696520656967656E746C636968656E2041627363686C
+            C3BC73736520C3BC6265726E6F6D6D656E202D20756E616268C3A46E67696720
+            766F6D204A6168720D0A20202041627363686C757373413A3D204C65726E6162
+            7363686E697474655B2741627363686C757373275D3B0D0A2020206C61656E67
+            65203A3D206C656E6774682841627363686C75737341292D323B0D0A20202041
+            627363686C757373413A3D20636F70792841627363686C757373412C6C61656E
+            67652C33293B0D0A20202041627363686C757373423A3D204C65726E61627363
+            686E697474655B2741627363686C7573735F42275D3B0D0A2020204162736368
+            6C757373423A3D20636F70792841627363686C757373422C31352C33293B0D0A
+            2020200D0A200D0A2020205269636854657874332E76697369626C653A3D4641
+            4C53453B0D0A2020204946204C65726E61627363686E697474655B27464B6C41
+            7053494D275D3D27313032303027207468656E205269636854657874332E7669
+            7369626C653A3D545255453B0D0A2020200D0A2020200D0A2020202F2FC39C62
+            657273636872696674206175662064657220342E205365697465206E75722C20
+            77656E6E2061756368204C65726E66656C6465722065696E676574726167656E
+            2073696E64202D2064616E6E205269636854657874320D0A2020207269636874
+            657874352E76697369626C653A3D46414C53453B0D0A2020200D0A2020204946
+            204C65726E66656C6465725A75466163686B6C617373652853636875656C6572
+            5B27466163686B6C617373655F4944275D293C3E2727207468656E2062656769
+            6E200D0A202020207269636874657874352E76697369626C653A3D545255453B
+            0D0A202020200D0A20202020656E643B0D0A202020205269636874657874322E
+            5269636854657874203A3D204C65726E66656C6465725A75466163686B6C6173
+            73652853636875656C65725B27466163686B6C617373655F4944275D293B2020
+            200D0A0D0A2020202F2F45696E626C656E64756E672046616368626572656963
+            682C2077656E6E20766F7268616E64656E0D0A2020202020206C6162656C3235
+            2E76697369626C653A3D46414C53453B0D0A2020202020204946204661636862
+            657265696368203C3E2727207468656E206C6162656C32352E76697369626C65
+            3A3D545255453B0D0A2020202020206C6162656C31322E76697369626C653A3D
+            46414C53453B0D0A20202020202049462053636877657270756E6B74203C3E27
+            27207468656E206C6162656C31322E76697369626C653A3D545255453B0D0A0D
+            0A2020202020200D0A656E643B0D0A656E643B0D0A0D436F6D706F6E656E744E
+            616D65060644657461696C094576656E744E616D65060B4265666F7265507269
+            6E74074576656E7449440218084361726574506F730102220206000001060F54
+            72614576656E7448616E646C65720B50726F6772616D4E616D6506104C616265
+            6C31354F6E476574546578740B50726F6772616D54797065070B747450726F63
+            656475726506536F75726365065870726F636564757265204C6162656C31354F
+            6E476574546578742876617220546578743A20537472696E67293B0D0A626567
+            696E0D0A0D0A202054657874203A3D2046616368626572656963683B0D0A0D0A
+            656E643B0D0A0D436F6D706F6E656E744E616D6506074C6162656C3135094576
+            656E744E616D6506094F6E47657454657874074576656E744944023508436172
+            6574506F730102170204000001060F5472614576656E7448616E646C65720B50
+            726F6772616D4E616D6506104C6162656C32334F6E476574546578740B50726F
+            6772616D54797065070B747450726F63656475726506536F7572636506597072
+            6F636564757265204C6162656C32334F6E476574546578742876617220546578
+            743A20537472696E67293B0D0A626567696E0D0A0D0A202054657874203A3D20
+            2053636877657270756E6B743B0D0A0D0A656E643B0D0A0D436F6D706F6E656E
+            744E616D6506074C6162656C3233094576656E744E616D6506094F6E47657454
+            657874074576656E7449440235084361726574506F730102180204000001060F
+            5472614576656E7448616E646C65720B50726F6772616D4E616D65060F4C6162
+            656C374F6E476574546578740B50726F6772616D54797065070B747450726F63
+            656475726506536F7572636506AA70726F636564757265204C6162656C374F6E
+            476574546578742876617220546578743A20537472696E67293B0D0A62656769
+            6E0D0A0D0A202054657874203A3D2027616D20272B204C65726E61627363686E
+            697474655B274B6F6E666572656E7A646174756D275D2B272062657374616E64
+            656E20756E642069737420626572656368746967742C20646965204265727566
+            7362657A656963686E756E67273B0D0A0D0A656E643B0D0A0D436F6D706F6E65
+            6E744E616D6506064C6162656C37094576656E744E616D6506094F6E47657454
+            657874074576656E7449440235084361726574506F730102680204000001060F
+            5472614576656E7448616E646C65720B50726F6772616D4E616D650611444254
+            65787431384F6E476574546578740B50726F6772616D54797065070B74745072
+            6F63656475726506536F75726365065670726F63656475726520444254657874
+            31384F6E476574546578742876617220546578743A20537472696E67293B0D0A
+            626567696E0D0A54657874203A3D2062657275663B0D0A200D0A20200D0A0D0A
+            656E643B0D0A0D436F6D706F6E656E744E616D65060844425465787431380945
+            76656E744E616D6506094F6E47657454657874074576656E7449440235084361
+            726574506F730102080203000000}
+        end
+        object ppDesignLayers2: TppDesignLayers
+          object ppDesignLayer2: TppDesignLayer
+            UserName = 'Foreground1'
+            LayerType = ltBanded
+            Index = 0
+          end
+        end
+      end
+    end
+    object ppSubReport2: TppSubReport
+      DesignLayer = ppDesignLayer1
+      UserName = 'SubReport2'
+      ExpandAll = False
+      KeepTogether = True
+      NewPrintJob = False
+      OutlineSettings.CreateNode = True
+      ParentPrinterSetup = False
+      ShiftRelativeTo = ppSubReport1
+      TraverseAllData = False
+      mmHeight = 5027
+      mmLeft = 0
+      mmTop = 6879
+      mmWidth = 390000
+      BandType = 4
+      LayerName = Foreground
+      mmBottomOffset = 0
+      mmOverFlowOffset = 0
+      mmStopPosition = 0
+      mmMinHeight = 0
+      object ppChildReport2: TppChildReport
+        PrinterSetup.BinName = 'Default'
+        PrinterSetup.DocumentName = 'ASZ-2016- BS(Anl A1.8 und A1.6).rtm'
+        PrinterSetup.Duplex = dpHorizontal
+        PrinterSetup.Orientation = poLandscape
+        PrinterSetup.PaperName = 'A3 297 x 420 mm'
+        PrinterSetup.PrinterName = 'Screen'
+        PrinterSetup.SaveDeviceSettings = False
+        PrinterSetup.mmMarginBottom = 10000
+        PrinterSetup.mmMarginLeft = 20000
+        PrinterSetup.mmMarginRight = 10000
+        PrinterSetup.mmMarginTop = 10000
+        PrinterSetup.mmPaperHeight = 297000
+        PrinterSetup.mmPaperWidth = 420000
+        PrinterSetup.PaperSize = 8
+        Template.Format = ftASCII
+        Units = utMillimeters
+        Version = '23.02'
+        mmColumnWidth = 390000
+        object ppDetailBand3: TppDetailBand
+          Border.mmPadding = 0
+          PrintHeight = phDynamic
+          mmBottomOffset = 0
+          mmHeight = 270000
+          mmPrintPosition = 0
+          object ppSubReport6: TppSubReport
+            DesignLayer = ppDesignLayer3
+            UserName = 'SubReport6'
+            ExpandAll = False
+            NewPrintJob = False
+            OutlineSettings.CreateNode = True
+            ParentWidth = False
+            TraverseAllData = False
+            DataPipelineName = 'plLernabschnitte'
+            mmHeight = 5027
+            mmLeft = 0
+            mmTop = 62442
+            mmWidth = 179917
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+            object ppChildReport6: TppChildReport
+              AutoStop = False
+              DataPipeline = dmPipelines.plLernabschnitte
+              PrinterSetup.BinName = 'Default'
+              PrinterSetup.DocumentName = 'ASZ-2016- BS(Anl A1.8 und A1.6).rtm'
+              PrinterSetup.Duplex = dpHorizontal
+              PrinterSetup.Orientation = poLandscape
+              PrinterSetup.PaperName = 'A3 297 x 420 mm'
+              PrinterSetup.PrinterName = 'Screen'
+              PrinterSetup.SaveDeviceSettings = False
+              PrinterSetup.mmMarginBottom = 10000
+              PrinterSetup.mmMarginLeft = 20000
+              PrinterSetup.mmMarginRight = 10000
+              PrinterSetup.mmMarginTop = 10000
+              PrinterSetup.mmPaperHeight = 297000
+              PrinterSetup.mmPaperWidth = 420000
+              PrinterSetup.PaperSize = 8
+              Template.Format = ftASCII
+              Units = utMillimeters
+              Version = '23.02'
+              mmColumnWidth = 0
+              DataPipelineName = 'plLernabschnitte'
+              object ppDetailBand7: TppDetailBand
+                Border.mmPadding = 0
+                PrintHeight = phDynamic
+                mmBottomOffset = 0
+                mmHeight = 62442
+                mmPrintPosition = 0
+                object ppLabel10: TppLabel
+                  DesignLayer = ppDesignLayer7
+                  UserName = 'Label10'
+                  Border.mmPadding = 0
+                  Caption = 'Bemerkungen:'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  Transparent = True
+                  mmHeight = 5027
+                  mmLeft = 10054
+                  mmTop = 28840
+                  mmWidth = 24606
+                  BandType = 4
+                  LayerName = Foreground4
+                end
+                object ppDBRichText1: TppDBRichText
+                  DesignLayer = ppDesignLayer7
+                  UserName = 'DBRichText1'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clWindowText
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  Border.mmPadding = 0
+                  ExportRTFAsBitmap = False
+                  DataPipeline = dmPipelines.plLernabschnitte
+                  RemoveEmptyLines = False
+                  Stretch = True
+                  Transparent = True
+                  DataPipelineName = 'plLernabschnitte'
+                  mmHeight = 20902
+                  mmLeft = 40217
+                  mmTop = 28840
+                  mmWidth = 129911
+                  BandType = 4
+                  LayerName = Foreground4
+                  mmBottomOffset = 0
+                  mmOverFlowOffset = 0
+                  mmStopPosition = 0
+                  mmMinHeight = 0
+                end
+                object ppLabel14: TppLabel
+                  DesignLayer = ppDesignLayer7
+                  UserName = 'Label14'
+                  Border.mmPadding = 0
+                  Caption = 'Label14'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  Transparent = True
+                  WordWrap = True
+                  mmHeight = 16140
+                  mmLeft = 10054
+                  mmTop = 10054
+                  mmWidth = 160073
+                  BandType = 4
+                  LayerName = Foreground4
+                end
+              end
+              object raCodeModule7: TraCodeModule
+                ProgramStream = {
+                  01060F5472614576656E7448616E646C65720B50726F6772616D4E616D650618
+                  44425269636854657874314F6E47657452696368546578740B50726F6772616D
+                  54797065070B747450726F63656475726506536F7572636506D070726F636564
+                  7572652044425269636854657874314F6E476574526963685465787428766172
+                  20546578743A20537472696E67293B0D0A626567696E0D0A2020204946202020
+                  4C65726E61627363686E697474655B275A6575676E697342656D275D3D272720
+                  7468656E20546578743A3D27206B65696E652720656C73650D0A202054657874
+                  203A3D204C65726E61627363686E697474655B275A6575676E697342656D275D
+                  3B0D0A2020546578743A3D5265706C61636544656661756C742854657874293B
+                  0D0A0D0A656E643B0D0A0D436F6D706F6E656E744E616D65060B444252696368
+                  5465787431094576656E744E616D65060D4F6E47657452696368546578740745
+                  76656E7449440235084361726574506F730102030204000001060F5472614576
+                  656E7448616E646C65720B50726F6772616D4E616D6506104C6162656C31344F
+                  6E476574546578740B50726F6772616D54797065070B747450726F6365647572
+                  6506536F75726365142A03000070726F636564757265204C6162656C31344F6E
+                  476574546578742876617220546578743A20537472696E67293B0D0A76617220
+                  616E666461742C20656E646461742C207072616B74696B756D203A2053545249
+                  4E473B0D0A20202020656E6465203A20494E54454745523B0D0A626567696E0D
+                  0A20205072616B74696B756D203A3D2730273B0D0A2020616E666461743A3D27
+                  30312E30382E272B20636F7079284C65726E61627363686E697474655B275363
+                  68756C6A61687254657874275D2C312C34293B0D0A2020656E64653A3D537472
+                  546F496E7428636F7079284C65726E61627363686E697474655B27536368756C
+                  6A61687254657874275D2C312C3429292B313B0D0A2020656E64646174203A3D
+                  2733312E30372E272B20496E74546F53747228656E6465293B0D0A2020494620
+                  4C6F61645665726D65726B65566F6E42697328275072616B74696B756D736461
+                  756572272C2720272C616E666461742C656E646461742C46414C5345293C3E27
+                  27207468656E200D0A20205072616B74696B756D3A3D4C6F61645665726D6572
+                  6B65566F6E42697328275072616B74696B756D736461756572272C2720272C61
+                  6E666461742C656E646461742C46414C53452920656C7365205072616B74696B
+                  756D3A3D5072616B74696B756D736461756572203B0D0A202020204946205363
+                  6875656C65725B2747657363686C65636874275D3D33207468656E0D0A202054
+                  657874203A3D202744657220536368C3BC6C65722720656C7365206966205363
+                  6875656C65725B2747657363686C65636874275D3D34207468656E2054657874
+                  203A3D2744696520536368C3BC6C6572696E2720656C736520546578743A3D53
+                  636875656C65725B27416C6C65566F726E616D656E4E616D65275D203B0D0A20
+                  20546578743A3D54657874202B2027206861742065696E2062696C64756E6773
+                  67616E676265676C656974656E646573205072616B74696B756D20696D20556D
+                  66616E6720766F6E20272B5072616B74696B756D2B27206162736F6C76696572
+                  742E273B0D0A20204946205072616B74696B756D203D20273027207468656E20
+                  54657874203A3D27273B200D0A656E643B0D0A20200D0A0D436F6D706F6E656E
+                  744E616D6506074C6162656C3134094576656E744E616D6506094F6E47657454
+                  657874074576656E7449440235084361726574506F73010277020C000000}
+              end
+              object ppDesignLayers7: TppDesignLayers
+                object ppDesignLayer7: TppDesignLayer
+                  UserName = 'Foreground4'
+                  LayerType = ltBanded
+                  Index = 0
+                end
+              end
+            end
+          end
+          object ppSubReport7: TppSubReport
+            DesignLayer = ppDesignLayer3
+            UserName = 'SubReport7'
+            ExpandAll = False
+            NewPrintJob = False
+            OutlineSettings.CreateNode = True
+            ParentPrinterSetup = False
+            ParentWidth = False
+            TraverseAllData = False
+            DataPipelineName = 'plLernabschnitte'
+            mmHeight = 5027
+            mmLeft = 215371
+            mmTop = 159544
+            mmWidth = 164571
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+            object ppChildReport7: TppChildReport
+              AutoStop = False
+              DataPipeline = dmPipelines.plLernabschnitte
+              PrinterSetup.BinName = 'Default'
+              PrinterSetup.DocumentName = 'ASZ-2016- BS(Anl A1.8 und A1.6).rtm'
+              PrinterSetup.Duplex = dpHorizontal
+              PrinterSetup.PaperName = 'A4 210 x 297 mm'
+              PrinterSetup.PrinterName = 'Screen'
+              PrinterSetup.SaveDeviceSettings = False
+              PrinterSetup.mmMarginBottom = 10000
+              PrinterSetup.mmMarginLeft = 20000
+              PrinterSetup.mmMarginRight = 10000
+              PrinterSetup.mmMarginTop = 10000
+              PrinterSetup.mmPaperHeight = 297000
+              PrinterSetup.mmPaperWidth = 210000
+              PrinterSetup.PaperSize = 9
+              Template.Format = ftASCII
+              Units = utMillimeters
+              Version = '23.02'
+              mmColumnWidth = 390000
+              DataPipelineName = 'plLernabschnitte'
+              object ppDetailBand8: TppDetailBand
+                Border.mmPadding = 0
+                PrintHeight = phDynamic
+                mmBottomOffset = 0
+                mmHeight = 64558
+                mmPrintPosition = 0
+                object ppDBText19: TppDBText
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'DBText19'
+                  AutoSize = True
+                  Border.mmPadding = 0
+                  DataField = 'Ort'
+                  DataPipeline = dmPipelines.EigeneSchule
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  ParentDataPipeline = False
+                  Transparent = True
+                  DataPipelineName = 'EigeneSchule'
+                  mmHeight = 5027
+                  mmLeft = 0
+                  mmTop = 7144
+                  mmWidth = 22225
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLabel22: TppLabel
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Label22'
+                  Border.mmPadding = 0
+                  Caption = '(Siegel)'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 8
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  TextAlignment = taCentered
+                  Transparent = True
+                  mmHeight = 3439
+                  mmLeft = 28575
+                  mmTop = 30692
+                  mmWidth = 8996
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLine1: TppLine
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Line1'
+                  Border.mmPadding = 0
+                  Position = lpBottom
+                  Weight = 0.750000000000000000
+                  mmHeight = 3969
+                  mmLeft = 89959
+                  mmTop = 7144
+                  mmWidth = 71702
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppDBText21: TppDBText
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'DBText201'
+                  AutoSize = True
+                  Border.mmPadding = 0
+                  DataField = 'SchulleiterName'
+                  DataPipeline = dmPipelines.EigeneSchule
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 10
+                  Font.Style = []
+                  ParentDataPipeline = False
+                  TextAlignment = taRightJustified
+                  Transparent = True
+                  DataPipelineName = 'EigeneSchule'
+                  mmHeight = 3969
+                  mmLeft = 151342
+                  mmTop = 37306
+                  mmWidth = 10319
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLine2: TppLine
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Line2'
+                  Border.mmPadding = 0
+                  Position = lpBottom
+                  Weight = 0.750000000000000000
+                  mmHeight = 3969
+                  mmLeft = 89959
+                  mmTop = 32544
+                  mmWidth = 71702
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLabel27: TppLabel
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Label27'
+                  AutoSize = False
+                  Border.mmPadding = 0
+                  Caption = 'Vorsitzende/Vorsitzender des allgemeinen Pr'#252'fungsausschusses'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 10
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  TextAlignment = taRightJustified
+                  Transparent = True
+                  WordWrap = True
+                  mmHeight = 10054
+                  mmLeft = 90489
+                  mmTop = 12171
+                  mmWidth = 71173
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLine6: TppLine
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Line6'
+                  Border.mmPadding = 0
+                  Position = lpBottom
+                  Weight = 0.750000000000000000
+                  mmHeight = 3969
+                  mmLeft = 0
+                  mmTop = 8203
+                  mmWidth = 71702
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+                object ppLabel11: TppLabel
+                  DesignLayer = ppDesignLayer8
+                  UserName = 'Label11'
+                  Border.mmPadding = 0
+                  Caption = 'Ort, Datum der Zeugnisausgabe'
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 10
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  Transparent = True
+                  mmHeight = 3969
+                  mmLeft = 0
+                  mmTop = 12171
+                  mmWidth = 45508
+                  BandType = 4
+                  LayerName = Foreground5
+                end
+              end
+              object raCodeModule8: TraCodeModule
+                ProgramStream = {
+                  01060F5472614576656E7448616E646C65720B50726F6772616D4E616D650611
+                  44425465787431394F6E476574546578740B50726F6772616D54797065070B74
+                  7450726F63656475726506536F75726365067B70726F63656475726520444254
+                  65787431394F6E476574546578742876617220546578743A20537472696E6729
+                  3B0D0A626567696E0D0A0D0A202054657874203A3D2054657874202B20272C20
+                  272B2020204C65726E61627363686E697474655B275A6575676E697344617475
+                  6D275D3B0D0A0D0A656E643B0D0A0D436F6D706F6E656E744E616D6506084442
+                  546578743139094576656E744E616D6506094F6E47657454657874074576656E
+                  7449440235084361726574506F7301023D0204000001060F5472614576656E74
+                  48616E646C65720B50726F6772616D4E616D6506124442546578743230314F6E
+                  476574546578740B50726F6772616D54797065070B747450726F636564757265
+                  06536F757263650C8D01000070726F636564757265204442546578743230314F
+                  6E476574546578742876617220546578743A20537472696E67293B0D0A766172
+                  20746974656C736C2C20736C616D74203A20535452494E473B0D0A626567696E
+                  0D0A20202049462020456967656E65536368756C655B27536368756C6C656974
+                  6572546974656C275D3C3E2727207468656E20746974656C736C3A3D20456967
+                  656E65536368756C655B27536368756C6C6569746572546974656C275D2B2027
+                  202720656C736520746974656C736C3A3D27273B0D0A20202049462020456967
+                  656E65536368756C655B27536368756C6C6569746572416D747362657A275D3C
+                  3E2727207468656E20736C616D743A3D272C20272B20456967656E6553636875
+                  6C655B27536368756C6C6569746572416D747362657A275D20656C736520736C
+                  616D743A3D27273B0D0A20202054657874203A3D20746974656C736C2B205465
+                  7874202B736C616D742B27202D20272B456967656E65536368756C655B275363
+                  68756C6C65697465724D57275D3B200D0A656E643B0D0A0D0A0D436F6D706F6E
+                  656E744E616D650609444254657874323031094576656E744E616D6506094F6E
+                  47657454657874074576656E7449440235084361726574506F7301022E020600
+                  0000}
+              end
+              object ppDesignLayers8: TppDesignLayers
+                object ppDesignLayer8: TppDesignLayer
+                  UserName = 'Foreground5'
+                  LayerType = ltBanded
+                  Index = 0
+                end
+              end
+            end
+          end
+          object ppRichText9: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText9'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 8
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText9'
+            ExportRTFAsBitmap = False
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
+              'c1 '#13#10'\pard\fi-160\li160\qj\cf1\super\f0\fs16 1 \nosupersub\f1  N' +
+              'otenstufen gem\'#39'e4\'#39'df \'#39'a7 48 Absatz 3 SchulG: sehr gut (1), gu' +
+              't (2), befriedigend (3), ausreichend (4), mangelhaft (5), ungen\' +
+              #39'fcgend (6)\f0\par'#13#10#13#10'\pard\fi-142\li142\qj\super 2 \nosupersub\' +
+              'f1  Der Unterricht in den modernen Fremdsprachen hat auf der nac' +
+              'h dem Fach in Klammern angegebenen Niveaustufe des \'#39'84Europ\'#39'e4' +
+              'ischen Referenzrahmens f\'#39'fcr Sprachen: Lernen, Lehren, Beurteil' +
+              'en\f0\ldblquote\f1  stattgefunden. Sind zwei Referenzniveaus aus' +
+              'gewiesen, ist das niedrigere in vollem Umfang, das h\'#39'f6here in ' +
+              'Anteilen erreicht. Bei mindestens ausreichenden Leistungen wird ' +
+              'der sprachliche Kompetenzerwerb auf diesem Niveau bescheinigt.\f' +
+              '0\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 25135
+            mmLeft = 10054
+            mmTop = 238126
+            mmWidth = 169863
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppRichText10: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText10'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 8
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText10'
+            ExportRTFAsBitmap = False
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
+              'c1 '#13#10'\pard\fi-227\li227\qj\cf1\super\f0\fs16 3 \nosupersub\f1  D' +
+              'ie F\'#39'e4cher im berufsbezogenen Lernbereich umfassen die auf der' +
+              ' R\'#39'fcckseite aufgef\'#39'fchrten Lernfelder. \f0\par'#13#10#13#10'\pard\par'#13#10 +
+              '}'#13#10#0
+            RemoveEmptyLines = False
+            ShiftRelativeTo = ppRichText9
+            Stretch = True
+            Transparent = True
+            mmHeight = 8996
+            mmLeft = 10054
+            mmTop = 256821
+            mmWidth = 169863
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppRichText11: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText11'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 8
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText11'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil Calibri;}{\f1\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red' +
+              '0\green0\blue0;}'#13#10'{\*\generator Riched20 10.0.26100}\viewkind4\u' +
+              'c1 '#13#10'\pard\qj\cf1\b\f0\fs16 Rechtsbehelfsbelehrung:\b0\par'#13#10'Gege' +
+              'n dieses Zeugnis kann innerhalb eines Monats nach Bekanntgabe de' +
+              's Zeugnisses Widerspruch eingelegt werden. Der Widerspruch ist b' +
+              'eim <dbtext datapipeline='#39'EigeneSchule'#39'>Bezeichnung1</dbtext>, <' +
+              'dbtext datapipeline='#39'EigeneSchule'#39'>Strasse</dbtext>, <dbtext dat' +
+              'apipeline='#39'EigeneSchule'#39'>PlzOrt</dbtext> zu erheben. \par'#13#10'\f1 F' +
+              'alls die Frist durch das Verschulden einer/eines Bevollm\'#39'e4chti' +
+              'gten vers\'#39'e4umt wird, wird dieses Verschulden der Widerspruchsf' +
+              '\'#39'fchrerin/dem Widerspruchsf\'#39'fchrer zugerechnet.\f0\par'#13#10#13#10'\par' +
+              'd\qr\tab\tab\tab\tab\tab\tab\tab\tab\tab Schulnummer: <dbtext da' +
+              'tapipeline='#39'EigeneSchule'#39'>SchulNr</dbtext>\par'#13#10#13#10'\pard\qj\par'#13#10 +
+              '}'#13#10#0
+            RemoveEmptyLines = False
+            ShiftRelativeTo = ppSubReport7
+            Stretch = True
+            Transparent = True
+            mmHeight = 37306
+            mmLeft = 215371
+            mmTop = 227542
+            mmWidth = 164571
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppRichText4: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText4'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = []
+            Border.mmPadding = 0
+            Caption = 'RichText4'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\sa160\sl' +
+              '252\slmult1\cf1\f0\fs24 In der Konferenz am <dbtext datapipeline' +
+              '='#39'plLernabschnitte'#39'>Konferenzdatum</dbtext> sind folgende Leistu' +
+              'ngen\super 1,2\nosupersub  festgestellt worden:\par'#13#10#13#10'\pard\par' +
+              #13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 13229
+            mmLeft = 10054
+            mmTop = 25929
+            mmWidth = 170536
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppLine3: TppLine
+            DesignLayer = ppDesignLayer3
+            UserName = 'Line3'
+            Border.mmPadding = 0
+            Position = lpBottom
+            Weight = 0.750000000000000000
+            mmHeight = 3969
+            mmLeft = 10054
+            mmTop = 233628
+            mmWidth = 44450
+            BandType = 4
+            LayerName = Foreground2
+          end
+          object ppSubReport3: TppSubReport
+            DesignLayer = ppDesignLayer3
+            UserName = 'SubReport3'
+            ExpandAll = False
+            NewPrintJob = False
+            OutlineSettings.CreateNode = True
+            ParentWidth = False
+            ShiftRelativeTo = ppRichText4
+            TraverseAllData = False
+            DataPipelineName = 'ppAbschlussarbeit'
+            mmHeight = 5027
+            mmLeft = 10054
+            mmTop = 42069
+            mmWidth = 169863
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+            object ppChildReport3: TppChildReport
+              AutoStop = False
+              DataPipeline = dmPipelines.ppAbschlussarbeit
+              PrinterSetup.BinName = 'Default'
+              PrinterSetup.DocumentName = 'ASZ-2016- 2jBFS (Anl B7).rtm'
+              PrinterSetup.Duplex = dpHorizontal
+              PrinterSetup.Orientation = poLandscape
+              PrinterSetup.PaperName = 'A3 297 x 420 mm'
+              PrinterSetup.PrinterName = 'Screen'
+              PrinterSetup.SaveDeviceSettings = False
+              PrinterSetup.mmMarginBottom = 10000
+              PrinterSetup.mmMarginLeft = 20000
+              PrinterSetup.mmMarginRight = 10000
+              PrinterSetup.mmMarginTop = 10000
+              PrinterSetup.mmPaperHeight = 297000
+              PrinterSetup.mmPaperWidth = 420000
+              PrinterSetup.PaperSize = 8
+              Template.Format = ftASCII
+              Units = utMillimeters
+              Version = '23.02'
+              mmColumnWidth = 0
+              DataPipelineName = 'ppAbschlussarbeit'
+              object ppTitleBand1: TppTitleBand
+                Border.mmPadding = 0
+                mmBottomOffset = 0
+                mmHeight = 6350
+                mmPrintPosition = 0
+                object ppLabel5: TppLabel
+                  DesignLayer = ppDesignLayer4
+                  UserName = 'Label24'
+                  Border.mmPadding = 0
+                  Caption = 'Themen und Ergebnisse der Abschlussarbeiten:'
+                  Font.Charset = DEFAULT_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  Transparent = True
+                  mmHeight = 5027
+                  mmLeft = 0
+                  mmTop = 1323
+                  mmWidth = 81227
+                  BandType = 1
+                  LayerName = PageLayer1
+                end
+              end
+              object ppDetailBand4: TppDetailBand
+                Border.mmPadding = 0
+                PrintHeight = phDynamic
+                mmBottomOffset = 0
+                mmHeight = 5500
+                mmPrintPosition = 0
+                object ppDBText9: TppDBText
+                  DesignLayer = ppDesignLayer4
+                  UserName = 'DBText8'
+                  Border.mmPadding = 0
+                  Color = clSilver
+                  DataField = 'Notenklartext'
+                  DataPipeline = dmPipelines.ppAbschlussarbeit
+                  Font.Charset = DEFAULT_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = [fsBold]
+                  TextAlignment = taCentered
+                  DataPipelineName = 'ppAbschlussarbeit'
+                  mmHeight = 5027
+                  mmLeft = 118101
+                  mmTop = 530
+                  mmWidth = 36561
+                  BandType = 4
+                  LayerName = PageLayer1
+                end
+                object ppDBText11: TppDBText
+                  DesignLayer = ppDesignLayer4
+                  UserName = 'DBText10'
+                  Border.mmPadding = 0
+                  DataField = 'LELS'
+                  DataPipeline = dmPipelines.ppAbschlussarbeit
+                  Font.Charset = ANSI_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  Transparent = True
+                  WordWrap = True
+                  DataPipelineName = 'ppAbschlussarbeit'
+                  mmHeight = 5027
+                  mmLeft = 0
+                  mmTop = 530
+                  mmWidth = 115936
+                  BandType = 4
+                  LayerName = PageLayer1
+                end
+              end
+              object ppSummaryBand2: TppSummaryBand
+                Border.mmPadding = 0
+                mmBottomOffset = 0
+                mmHeight = 14817
+                mmPrintPosition = 0
+                object ppLabel6: TppLabel
+                  DesignLayer = ppDesignLayer4
+                  UserName = 'Label26'
+                  AutoSize = False
+                  Border.mmPadding = 0
+                  Caption = 
+                    'Der Abschluss ist im Deutschen und Europ'#228'ischen Qualifikationsra' +
+                    'hmen dem Niveau 4 zugeordnet.'
+                  Font.Charset = DEFAULT_CHARSET
+                  Font.Color = clBlack
+                  Font.Name = 'Calibri'
+                  Font.Size = 12
+                  Font.Style = []
+                  FormFieldSettings.FormSubmitInfo.SubmitMethod = fstPost
+                  FormFieldSettings.FormFieldType = fftNone
+                  Transparent = True
+                  WordWrap = True
+                  mmHeight = 11113
+                  mmLeft = 0
+                  mmTop = 2646
+                  mmWidth = 153940
+                  BandType = 7
+                  LayerName = PageLayer1
+                end
+              end
+              object raCodeModule3: TraCodeModule
+                ProgramStream = {
+                  01060F5472614576656E7448616E646C65720B50726F6772616D4E616D650610
+                  444254657874384F6E476574546578740B50726F6772616D54797065070B7474
+                  50726F63656475726506536F75726365067F70726F6365647572652044425465
+                  7874384F6E476574546578742876617220546578743A20537472696E67293B0D
+                  0A626567696E0D0A0D0A207B2054657874203A3D205A656E737572546F537472
+                  2841627363686C7573736172626569745B274E6F74656E6B6C61727465787427
+                  5D293B2020207D0D0A0D0A656E643B0D0A0D436F6D706F6E656E744E616D6506
+                  0744425465787438094576656E744E616D6506094F6E47657454657874074576
+                  656E7449440235084361726574506F7301023E0204000000}
+              end
+              object ppDesignLayers4: TppDesignLayers
+                object ppDesignLayer4: TppDesignLayer
+                  UserName = 'PageLayer1'
+                  LayerType = ltBanded
+                  Index = 0
+                end
+              end
+            end
+          end
+          object ppRichText6: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText6'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            Border.mmPadding = 0
+            Caption = 'RichText6'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\cf1\f0\f' +
+              's24 2. Seite des Zeugnisses f\'#39'fcr <dbtext datapipeline='#39'Schuele' +
+              'r'#39'>AdressAnrede</dbtext>\b  <dbtext datapipeline='#39'Schueler'#39'>Alle' +
+              'VornamenName</dbtext>\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 6350
+            mmLeft = 10054
+            mmTop = 6085
+            mmWidth = 166688
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+          object ppRichText7: TppRichText
+            DesignLayer = ppDesignLayer3
+            UserName = 'RichText7'
+            Font.Charset = ANSI_CHARSET
+            Font.Color = clBlack
+            Font.Name = 'Calibri'
+            Font.Size = 12
+            Font.Style = [fsBold]
+            Border.mmPadding = 0
+            Caption = 'RichText7'
+            ExportRTFAsBitmap = False
+            MailMerge = True
+            RichText = 
+              '{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1031{\fonttbl{\f' +
+              '0\fnil\fcharset0 Calibri;}}'#13#10'{\colortbl ;\red0\green0\blue0;}'#13#10'{' +
+              '\*\generator Riched20 10.0.26100}\viewkind4\uc1 '#13#10'\pard\cf1\f0\f' +
+              's24 3. Seite des Zeugnisses f\'#39'fcr <dbtext datapipeline='#39'Schuele' +
+              'r'#39'>AdressAnrede</dbtext>\b  <dbtext datapipeline='#39'Schueler'#39'>Alle' +
+              'VornamenName</dbtext>\par'#13#10'}'#13#10#0
+            RemoveEmptyLines = False
+            Stretch = True
+            Transparent = True
+            mmHeight = 6350
+            mmLeft = 215371
+            mmTop = 6085
+            mmWidth = 166688
+            BandType = 4
+            LayerName = Foreground2
+            mmBottomOffset = 0
+            mmOverFlowOffset = 0
+            mmStopPosition = 0
+            mmMinHeight = 0
+          end
+        end
+        object raCodeModule4: TraCodeModule
+          ProgramStream = {
+            01060F5472614576656E7448616E646C65720B50726F6772616D4E616D650611
+            44657461696C4265666F72655072696E740B50726F6772616D54797065070B74
+            7450726F63656475726506536F75726365143102000070726F63656475726520
+            44657461696C4265666F72655072696E743B0D0A626567696E0D0A2020207B68
+            6965722077657264656E2064696520616C6C67656D65696E62696C64656E6465
+            6E2041627363686CC3BC7373652065696E2D2F6175736765626C656E6465747D
+            0D0A202020207B5269636854657874362E76697369626C653A3D46414C53453B
+            0D0A202020204946202841627363686C757373413D27464F522729206F722028
+            41627363686C757373413D274F52372729207468656E20526963685465787436
+            2E76697369626C653A3D545255453B0D0A202020205269636854657874372E76
+            697369626C653A3D46414C53453B0D0A2020202049462041627363686C757373
+            413D2746474F27207468656E205269636854657874372E76697369626C653A3D
+            545255453B0D0A202020205269636854657874352E76697369626C653A3D4641
+            4C53453B0D0A2020202049462041627363686C757373413D2748534127207468
+            656E205269636854657874352E76697369626C653A3D545255453B207D0D0A20
+            2020207B4C65726E66656C646572206E75722077656E6E20766F7268616E6465
+            6E7D0D0A2020202020526963685465787431302E76697369626C653A3D46414C
+            53453B0D0A2020204946204C65726E66656C6465725A75466163686B6C617373
+            652853636875656C65725B27466163686B6C617373655F4944275D293C3E2727
+            207468656E20526963685465787431302E76697369626C653A3D545255453B0D
+            0A656E643B0D0A0D436F6D706F6E656E744E616D65060644657461696C094576
+            656E744E616D65060B4265666F72655072696E74074576656E74494402180843
+            61726574506F730102380209000000}
+        end
+        object ppDesignLayers3: TppDesignLayers
+          object ppDesignLayer3: TppDesignLayer
+            UserName = 'Foreground2'
+            LayerType = ltBanded
+            Index = 0
+          end
+        end
+      end
+    end
+  end
+  object ppGroup1: TppGroup
+    BreakName = 'ID'
+    DataPipeline = dmPipelines.Schueler
+    GroupFileSettings.NewFile = False
+    GroupFileSettings.EmailFile = False
+    OutlineSettings.CreateNode = True
+    NewPage = True
+    StartOnOddPage = False
+    UserName = 'Group1'
+    mmNewColumnThreshold = 0
+    mmNewPageThreshold = 0
+    DataPipelineName = 'Schueler'
+    NewFile = False
+    object ppGroupHeaderBand1: TppGroupHeaderBand
+      Border.mmPadding = 0
+      mmBottomOffset = 0
+      mmHeight = 0
+      mmPrintPosition = 0
+    end
+    object ppGroupFooterBand1: TppGroupFooterBand
+      Border.mmPadding = 0
+      HideWhenOneDetail = False
+      mmBottomOffset = 0
+      mmHeight = 0
+      mmPrintPosition = 0
+    end
+  end
+  object raCodeModule2: TraCodeModule
+    ProgramStream = {
+      01060D54726156617250726F6772616D094368696C645479706502110B50726F
+      6772616D4E616D6506095661726961626C65730B50726F6772616D5479706507
+      0B747450726F63656475726506536F7572636506E070726F6365647572652056
+      61726961626C65733B0D0A7661720D0A20202020202046616368626572656963
+      68203A20535452494E473B0D0A20202020202053636877657270756E6B74203A
+      20535452494E473B0D0A20202020202041627363686C75737341203A20535452
+      494E473B0D0A20202020202041627363686C75737342203A20535452494E473B
+      0D0A2020202020205072616B74696B756D736461756572203A20535452494E47
+      3B0D0A202020202020766F727363686C61672C206265727566203A537472696E
+      673B0D0A0D0A626567696E0D0A0D0A656E643B0D0A084361726574506F730102
+      200207000001060F5472614576656E7448616E646C65720B50726F6772616D4E
+      616D6506115265706F72744265666F72655072696E740B50726F6772616D5479
+      7065070B747450726F63656475726506536F75726365143701000070726F6365
+      64757265205265706F72744265666F72655072696E743B0D0A626567696E0D0A
+      20205072616B74696B756D736461756572203A3D20537472696E67496E707574
+      2827426974746520556D66616E6720646573205072616B74696B756D73206569
+      6E676562656E2028303D6B65696E205072616B74696B756D292E204469657365
+      722045696E74726167206B616E6E2064757263682065696E656E205665726D65
+      726B2028225072616B74696B756D736461756572222920C3BC62657273636872
+      696562656E2077657264656E2E272C273320576F6368656E27293B0D0A0D0A0D
+      0A766F727363686C61673A3D2753746161746C6963682067657072C3BC667465
+      7220272B4C65726E61627363686E697474655B27466163686B6C617373655F6D
+      275D3B0D0A20202020200D0A656E643B0D0A0D436F6D706F6E656E744E616D65
+      06065265706F7274094576656E744E616D65060B4265666F72655072696E7407
+      4576656E7449440201084361726574506F730102010208000001060F54726145
+      76656E7448616E646C65720B50726F6772616D4E616D65061144657461696C42
+      65666F72655072696E740B50726F6772616D54797065070B747450726F636564
+      75726506536F75726365143202000070726F6365647572652044657461696C42
+      65666F72655072696E743B0D0A626567696E0D0A0D0A20202020466163686265
+      7265696368203A3D27273B0D0A2020207B4946204C65726E61627363686E6974
+      74655B27464B6C417053494D275D3D2027313036303327207468656E20466163
+      6862657265696368203A3D2027456C656B74726F746563686E696B2720656C73
+      650D0A2020204946204C65726E61627363686E697474655B27464B6C41705349
+      4D275D3D2027313033303127207468656E204661636862657265696368203A3D
+      202746617262746563686E696B20756E64205261756D67657374616C74756E67
+      2720656C73650D0A2020204946204C65726E61627363686E697474655B27464B
+      6C417053494D275D3D2027313036303827207468656E20466163686265726569
+      6368203A3D202754657874696C746563686E696B20756E642042656B6C656964
+      756E672720656C73650D0A2020204946204C65726E61627363686E697474655B
+      27464B6C417053494D275D3D2027313039303027207468656E20466163686265
+      7265696368203A3D2027496E7465726E6174696F6E616C652046C3B672646572
+      6B6C61737365273B207D0D0A202020202046616368626572656963683A3D4C65
+      726E61627363686E697474655B274265727566736562656E6531275D3B0D0A20
+      202053636877657270756E6B743A3D204C65726E61627363686E697474655B27
+      4265727566736562656E6532275D3B0D0A20202020202020200D0A656E643B0D
+      0A0D436F6D706F6E656E744E616D65060644657461696C094576656E744E616D
+      65060B4265666F72655072696E74074576656E7449440218084361726574506F
+      730102010201000001060F5472614576656E7448616E646C65720B50726F6772
+      616D4E616D65061647726F7570314265666F726547726F7570427265616B0B50
+      726F6772616D54797065070B747450726F63656475726506536F757263651404
+      03000070726F6365647572652047726F7570314265666F726547726F75704272
+      65616B3B0D0A5641520D0A20206F7074696F6E656E203A20535452494E473B0D
+      0A20207472656E6E7A65696368656E203A20535452494E473B0D0A0D0A626567
+      696E0D0A204946202053636875656C65725B2747657363686C65636874275D3D
+      33207468656E2062657275663A3D202753746161746C6963682067657072C3BC
+      6674657220272B204C65726E61627363686E697474655B274265727566736265
+      7A656963686E756E67275D3B0D0A204946202053636875656C65725B27476573
+      63686C65636874275D3D34207468656E206265727566203A3D20275374616174
+      6C6963682067657072C3BC66746520272B4C65726E61627363686E697474655B
+      2742657275667362657A656963686E756E67275D3B0D0A204946202028536368
+      75656C65725B2747657363686C65636874275D3D3529206F7220285363687565
+      6C65725B2747657363686C65636874275D3D3629207468656E20204946202028
+      53636875656C65725B2747657363686C65636874275D3D3529206F7220285363
+      6875656C65725B2747657363686C65636874275D3D3629207468656E20424547
+      494E0D0A202020207472656E6E7A65696368656E203A3D202723273B0D0A2020
+      20206F7074696F6E656E203A3D202753746161746C6963682067657072C3BC66
+      74657220272B4C65726E61627363686E697474655B27466163686B6C61737365
+      5F6D275D202B207472656E6E7A65696368656E202B202753746161746C696368
+      2067657072C3BC66746520272B4C65726E61627363686E697474655B27466163
+      686B6C617373655F77275D3B0D0A202020206265727566203A3D2053656C6563
+      74537472696E6745782827426974746520466F726D2064657220426572756673
+      62657A656963686E756E672077C3A4686C656E2066C3BC7220272B5363687565
+      6C65725B274E616D65566F726E616D65275D2B27203A272C206F7074696F6E65
+      6E2C207472656E6E7A65696368656E293B0D0A2020454E443B200D0A0D0A2065
+      6E643B0D0A0D0A0D436F6D706F6E656E744E616D65060647726F757031094576
+      656E744E616D6506104265666F726547726F7570427265616B074576656E7449
+      44021C084361726574506F730102010209000000}
+  end
+  object ppDesignLayers1: TppDesignLayers
+    object ppDesignLayer1: TppDesignLayer
+      UserName = 'Foreground'
+      LayerType = ltBanded
+      Index = 0
+    end
+  end
+  object ppParameterList1: TppParameterList
+    object ppArchivierung: TppParameter
+      AutoSearchSettings.LogicalPrefix = []
+      AutoSearchSettings.Mandatory = True
+      DataType = dtString
+      LookupList.Strings = (
+        'immer'
+        'nie'
+        'Schildvorgabe')
+      LookupSettings.DisplayType = dtNameOnly
+      LookupSettings.SortOrder = soName
+      Value = ''
+      UserName = 'Archivierung'
+    end
+  end
+end
