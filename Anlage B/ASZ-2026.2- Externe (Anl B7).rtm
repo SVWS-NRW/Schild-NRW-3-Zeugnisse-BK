@@ -640,7 +640,7 @@ object RepOrt: TppReport
             mmHeight = 5027
             mmLeft = 194998
             mmTop = 10054
-            mmWidth = 190765
+            mmWidth = 184944
             BandType = 4
             LayerName = Foreground1
             mmBottomOffset = 0
