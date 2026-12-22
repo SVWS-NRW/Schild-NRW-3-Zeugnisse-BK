@@ -17,7 +17,7 @@ object RepOrt: TppReport
   PrinterSetup.PaperSize = 8
   SaveAsTemplate = True
   Template.FileName = 
-    'C:\SVWS-Arbeitsverzeichnis\Schild-Reports\Zeugnisse 2026\Anlage ' +
+    'C:\SVWS-Arbeitsverzeichnis\SchILD-Reports\Zeugnisse 2026\Anlage ' +
     'A BS\AGZ-2026.2- BS(Anl A1.7).rtm'
   Template.Format = ftASCII
   Units = utMillimeters
@@ -1526,7 +1526,7 @@ object RepOrt: TppReport
               'i200\sa160\sl252\slmult1\cf1\super\f0\fs16 3 \nosupersub  Die de' +
               'n F\'#39'e4chern zugeordneten Lernfelder sind mit ihrer Bezeichnung ' +
               'und Zuordnung zum Ausbildungsjahr auf der letzten Seite dieses Z' +
-              'eugnisses ausgewiesen..\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
+              'eugnisses ausgewiesen.\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
             RemoveEmptyLines = False
             Stretch = True
             Transparent = True

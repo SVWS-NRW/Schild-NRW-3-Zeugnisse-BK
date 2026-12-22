@@ -16,9 +16,8 @@ object RepOrt: TppReport
   PrinterSetup.mmPaperWidth = 420000
   PrinterSetup.PaperSize = 8
   SaveAsTemplate = True
-  Template.FileName = 
-    'C:\SVWS-Arbeitsverzeichnis\SchILD-Reports\Zeugnisse 2026\Anlage ' +
-    'A BS\AGZ-2026.1- BS(Anl A1.7).rtm'
+  Template.FileName =
+    'C:\SVWS-Arbeitsverzeichnis\SchILD-Reports\Zeugnisse 2026\Anlage A BS\AGZ-2026.1- BS(Anl A1.7).rtm'
   Template.Format = ftASCII
   Units = utMillimeters
   AllowPrintToArchive = True

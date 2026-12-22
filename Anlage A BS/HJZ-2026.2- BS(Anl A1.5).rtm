@@ -1704,13 +1704,13 @@ object RepOrt: TppReport
               'i200\sa160\sl252\slmult1\cf1\super\f0\fs16 2 \nosupersub  Die de' +
               'n F\'#39'e4chern zugeordneten Lernfelder sind mit ihrer Bezeichnung ' +
               'und Zuordnung zum Ausbildungsjahr auf der letzten Seite dieses Z' +
-              'eugnisses ausgewiesen..\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
+              'eugnisses ausgewiesen.\par'#13#10#13#10'\pard\par'#13#10'}'#13#10#0
             RemoveEmptyLines = False
             Stretch = True
             Transparent = True
-            mmHeight = 11113
+            mmHeight = 8996
             mmLeft = 10054
-            mmTop = 253471
+            mmTop = 259028
             mmWidth = 159015
             BandType = 4
             LayerName = Foreground2
@@ -2137,8 +2137,8 @@ object RepOrt: TppReport
             Stretch = True
             Transparent = True
             mmHeight = 5821
-            mmLeft = 10054
-            mmTop = 246063
+            mmLeft = 9260
+            mmTop = 254001
             mmWidth = 159809
             BandType = 4
             LayerName = Foreground2
@@ -2155,7 +2155,7 @@ object RepOrt: TppReport
             Weight = 0.750000000000000000
             mmHeight = 3969
             mmLeft = 10054
-            mmTop = 241830
+            mmTop = 248709
             mmWidth = 44450
             BandType = 4
             LayerName = Foreground2
