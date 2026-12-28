@@ -37,7 +37,9 @@ Beispiel für einen Vermerkeintrag:
 Die Ausgabe der Sprachniveaus auf AGZ und ASZ erfolgt durch Eintrag bei der Sprachenfolge unter Laufbahninfo.
 
 ### Zeugniskopf
-Die rtm-Datei mit dem Schulkopf muss im Ordner *Subreports* zu finden sein.  
+Für die Zeugnisse gibt es zwei unterschiedliche Subreports, die im Ordner *Subreports* gespeichert werden.
+- Zeugnis_Kopf für ASZ.rtm für alle Abschlusszeugnisse.
+- Zeugnis_Kopf.rtm für alle anderen Zeugnisse.  
 In Abschlusszeugnissen ist als festes Bild das Wappen des Landes NRW eingebaut. Dieses sollte durch das Wappen des Schulträgers ersetzt werden.
 
 ### Zeugnisbemerkungen
