@@ -1,4 +1,17 @@
-# Version 1.0.2
+# Version 1.0.3 #
+
+Anpassungen und Fehlerbehebungen
+
+**Allgemein**
+
+Für die Zeugnisse gibt es nun zwei Subreports:
+- Subreport für Abschlusszeugnisse: Zeugnis_Kopf für ASZ.rtm
+- Subreport für alle anderen Zeugnisse: Zeugnis_Kopf.rtm
+
+Die Hinweise zu den einzeln Reports wurden ergänzt: 
+[HinweiseZeugnisseBK](https://github.com/SVWS-NRW/Schild-NRW-3-Zeugnisse-BK/blob/dev/HinweiseZeugnisseBK.md)
+
+# Version 1.0.2 #
 
 Anpassungen und Fehlerbehebungen  
 
